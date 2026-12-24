@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-limestone font-sans text-juniper-deep antialiased; }
+  ::selection { @apply bg-ochre-soft; }
+  :focus-visible { outline: 2px solid #B9852A; outline-offset: 3px; }
+}
+
+@layer components {
+  .btn { @apply inline-flex min-h-11 items-center justify-center rounded-full px-6 font-semibold transition-colors; }
+  .btn-primary { @apply btn bg-juniper text-snow hover:bg-juniper-deep; }
+  .btn-ochre { @apply btn bg-ochre text-juniper-deep hover:bg-ochre-soft; }
+  .btn-quiet { @apply btn border border-juniper/25 text-juniper hover:border-juniper; }
+  .condensed { font-stretch: 72%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
